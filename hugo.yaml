@@ -1,0 +1,60 @@
+baseURL: https://www.kpat.ai/
+locale: en
+title: Kenneth Pat
+theme: PaperMod
+
+params:
+  defaultTheme: auto # Respects OS dark/light mode + shows manual toggle
+  ShowCodeCopyButtons: true # Adds a Copy button to BibTeX code blocks
+  socialIcons:
+    - name: email
+      title: "Email"
+      url: "mailto:me@kpat.ai"
+    - name: linkedin
+      title: "LinkedIn"
+      url: "https://www.linkedin.com/in/kenpat/"
+    - name: github
+      title: "GitHub"
+      url: "https://github.com/kennethpat"
+    - name: googlescholar
+      title: "Google Scholar"
+      url: "https://scholar.google.com/citations?user=R9PumigAAAAJ"
+    - name: orcid
+      title: "ORCID"
+      url: "https://orcid.org/0009-0008-8388-7917"
+    - name: cv
+      title: "Résumé"
+      url: "/files/resume.pdf"
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true # Allows <div class="..."> and <details> inside _index.md
+
+languages:
+  en:
+    locale: en-US
+    label: "English"
+    weight: 1
+    title: "Kenneth Pat"
+    params:
+      profileMode:
+        enabled: true
+        title: "Kenneth Pat"
+        subtitle: "Developer · Researcher · Portfolio"
+        imageUrl: "images/avatar.jpg" # Placed at static/images/avatar.jpg
+        imageWidth: 160
+        imageHeight: 160
+        buttons:
+          - name: Projects
+            url: projects/
+          - name: Posts
+            url: posts/
+    menu:
+      main:
+        - name: Projects
+          pageRef: /projects
+          weight: 10
+        - name: Posts
+          pageRef: /posts
+          weight: 20

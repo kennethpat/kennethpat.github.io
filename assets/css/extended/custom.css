@@ -1,0 +1,165 @@
+:root {
+  --main-width: 880px;
+  --link-color: #1d5d9b;
+  --link-hover: #144270;
+}
+
+body.list {
+  background: var(--theme);
+}
+
+body.dark,
+[data-theme="dark"] {
+  --link-color: #6ba8e5;
+  --link-hover: #91c4f2;
+}
+
+.post-content a,
+.post-content a:visited {
+  color: var(--link-color);
+  text-decoration: none;
+  box-shadow: none;
+}
+
+.post-content a:hover,
+.post-content a:focus-visible {
+  color: var(--link-hover);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.post-content a.anchor,
+.post-content a.anchor:hover {
+  color: var(--secondary);
+  text-decoration: none;
+  box-shadow: none;
+}
+
+.home-profile-info .social-icons {
+  display: flex;
+  align-items: left;
+}
+
+.home-profile-info .social-icons a {
+  color: var(--link-color);
+  text-decoration: none;
+  box-shadow: none;
+  margin: 0;
+}
+
+.home-profile-info .social-icons a:hover {
+  color: var(--link-hover);
+}
+
+.home-profile-info .social-icons a:not(:last-of-type) {
+  margin-inline-end: 0;
+}
+
+.home-profile-info .social-icons svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+.home-profile {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 1rem 0 2rem;
+}
+
+.home-avatar {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  margin: 0 !important;
+  flex-shrink: 0;
+}
+
+.home-profile-info h1 {
+  margin: 0 0 0.4rem;
+  font-size: 2rem;
+}
+
+.home-profile-info p {
+  margin: 0.25rem 0;
+  color: var(--primary);
+}
+
+.news-toggle summary,
+.bibtex-toggle summary {
+  cursor: pointer;
+  color: var(--secondary);
+  font-size: 0.9rem;
+  margin: 0.4rem 0 0.6rem;
+}
+
+.news-toggle summary:hover,
+.bibtex-toggle summary:hover {
+  color: var(--primary);
+}
+
+.bibtex-toggle .highlight:not(table) {
+  background: var(--code-block-bg) !important;
+  border-radius: var(--radius);
+  margin: 0.5rem 0;
+}
+
+.bibtex-toggle .highlight pre {
+  background: transparent !important;
+  margin: 0;
+}
+
+.bibtex-toggle pre code {
+  display: block;
+  margin: 0;
+  padding: 12px 16px;
+  background: transparent !important;
+  overflow-x: auto;
+}
+
+.bibtex-toggle pre code:empty {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .home-profile {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .home-profile-info .social-icons {
+    justify-content: center;
+  }
+}
+
+.live-clocks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 2.25rem;
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  font-variant-numeric: tabular-nums;
+}
+
+.clock-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+}
+
+.clock-label {
+  color: var(--primary);
+  font-size: 1rem;
+  font-weight: normal;
+}
+
+.clock-value {
+  color: var(--primary);
+  font-size: 1rem;
+  font-weight: bold;
+}

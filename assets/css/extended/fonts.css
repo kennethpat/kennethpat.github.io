@@ -1,0 +1,62 @@
+/* Default sans-serif stack (covers en-US, es-MX, and Latin text globally) */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Segoe", "Roboto",
+    "Helvetica Neue", "Helvetica", "Lucida Grande", "Lucida Sans Unicode",
+    "Droid Sans", "Arial", sans-serif;
+}
+
+/* Default monospace stack (code blocks, BibTeX, inline code) */
+code,
+pre,
+kbd,
+samp {
+  font-family: ui-monospace, "SFMono-Regular", "SF Mono", "Menlo", "Monaco",
+  "Cascadia Code", "Cascadia Mono", "Consolas", "Droid Sans Mono", "Liberation Mono",
+  "Courier", "Courier New", monospace;
+}
+
+/* Traditional Chinese (Hong Kong) — Latin stack first, HK CJK fallback */
+:lang(zh-HK),
+:lang(zh) {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Segoe", "Roboto",
+    "Helvetica Neue", "Helvetica", "Lucida Grande", "Lucida Sans Unicode",
+    "Droid Sans", "Arial", "PingFang HK", "PingFang MO", "Noto Sans HK", 
+    "Noto Sans CJK HK", "PingFang TC", "Noto Sans TC", "Noto Sans CJK TC",
+    "Microsoft JhengHei", "Microsoft JhengHei UI", "Heiti TC", sans-serif;
+}
+
+code:lang(zh-HK),
+pre:lang(zh-HK),
+kbd:lang(zh-HK),
+samp:lang(zh-HK),
+code:lang(zh),
+pre:lang(zh),
+kbd:lang(zh),
+samp:lang(zh) {
+  font-family: ui-monospace, "SFMono-Regular", "SF Mono", "Menlo", "Monaco",
+  "Cascadia Code", "Cascadia Mono", "Consolas", "Droid Sans Mono", "Liberation Mono",
+  "Courier", "Courier New", monospace;
+}
+
+/* Japanese (Japan) — Latin stack first, JP CJK fallback */
+:lang(ja-JP),
+:lang(ja) {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Segoe", "Roboto",
+    "Helvetica Neue", "Helvetica", "Lucida Grande", "Lucida Sans Unicode",
+    "Droid Sans", "Arial", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Osaka",
+    "Noto Sans JP", "Noto Sans CJK JP", "Yu Gothic", "Yu Gothic UI", "Meiryo", 
+    "Meiryo UI", "MS Gothic", "MS PGothic", "MS UI Gothic", sans-serif;
+}
+
+code:lang(ja-JP),
+pre:lang(ja-JP),
+kbd:lang(ja-JP),
+samp:lang(ja-JP),
+code:lang(ja),
+pre:lang(ja),
+kbd:lang(ja),
+samp:lang(ja) {
+  font-family: ui-monospace, "SFMono-Regular", "SF Mono", "Menlo", "Monaco",
+  "Cascadia Code", "Cascadia Mono", "Consolas", "Droid Sans Mono", "Liberation Mono",
+  "Courier", "Courier New", monospace;
+}
