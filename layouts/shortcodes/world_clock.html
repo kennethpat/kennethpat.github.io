@@ -1,0 +1,22 @@
+<div class="live-clocks" data-my-tz="America/New_York">
+  <div class="clock-item">
+    <span class="clock-label">{{ .Get "my" | default "My time" }}</span>
+    <span class="clock-value" data-clock="my">--:--:--</span>
+  </div>
+  <div class="clock-item">
+    <span class="clock-label">{{ .Get "your" | default "Your time" }}</span>
+    <span class="clock-value" data-clock="your">--:--:--</span>
+  </div>
+  <div class="clock-item">
+    <span class="clock-label">{{ .Get "utc" | default "UTC" }}</span>
+    <span class="clock-value" data-clock="utc">--:--:--</span>
+  </div>
+</div>
+
+{{- if not (.Page.Store.Get "worldClockLoaded") -}}
+  {{- .Page.Store.Set "worldClockLoaded" true -}}
+  {{- with resources.Get "js/world-clock.js" -}}
+    {{- $js := . | minify | fingerprint -}}
+    <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+  {{- end -}}
+{{- end -}}
