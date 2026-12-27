@@ -1,4 +1,4 @@
-baseURL: https://www.kpat.ai/
+baseURL: "https://kennethpat.github.io/"
 locale: en
 title: Kenneth Pat
 theme: PaperMod
@@ -58,3 +58,7 @@ languages:
         - name: Posts
           pageRef: /posts
           weight: 20
+
+caches:
+  images:
+    dir: :cacheDir/images
