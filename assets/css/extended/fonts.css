@@ -22,13 +22,45 @@ samp {
     "Helvetica Neue", "Helvetica", "Lucida Grande", "Lucida Sans Unicode",
     "Droid Sans", "Arial", "PingFang HK", "PingFang MO", "Noto Sans HK", 
     "Noto Sans CJK HK", "PingFang TC", "Noto Sans TC", "Noto Sans CJK TC",
-    "Microsoft JhengHei", "Microsoft JhengHei UI", "Heiti TC", sans-serif;
+    "Microsoft JhengHei", "Microsoft JhengHei UI", "Heiti TC", "PingFang SC",
+    "Noto Sans SC", "Noto Sans CJK SC", "Microsoft YaHei", "Microsoft YaHei UI",
+    sans-serif;
+}
+
+/* Traditional Chinese (Taiwan) — Latin stack first, TC CJK fallback */
+:lang(zh-TW) {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Segoe", "Roboto",
+    "Helvetica Neue", "Helvetica", "Lucida Grande", "Lucida Sans Unicode",
+    "Droid Sans", "Arial", "PingFang TC", "Noto Sans TC", "Noto Sans CJK TC",
+    "PingFang HK", "PingFang MO", "Noto Sans HK", "Noto Sans CJK HK", 
+    "Microsoft JhengHei", "Microsoft JhengHei UI", "Heiti TC", "PingFang SC",
+    "Noto Sans SC", "Noto Sans CJK SC", "Microsoft YaHei", "Microsoft YaHei UI",
+    sans-serif;
+}
+
+/* Simplified Chinese (China) — Latin stack first, SC CJK fallback */
+:lang(zh-CN) {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Segoe", "Roboto",
+    "Helvetica Neue", "Helvetica", "Lucida Grande", "Lucida Sans Unicode",
+    "Droid Sans", "Arial", "PingFang SC", "Noto Sans SC", "Noto Sans CJK SC",
+    "Microsoft YaHei", "Microsoft YaHei UI", "Heiti SC", "DengXian", "SimHei",
+    "PingFang HK", "PingFang MO", "Noto Sans HK", "Noto Sans CJK HK", "PingFang TC",
+    "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei", "Microsoft JhengHei UI",
+    sans-serif;
 }
 
 code:lang(zh-HK),
 pre:lang(zh-HK),
 kbd:lang(zh-HK),
 samp:lang(zh-HK),
+code:lang(zh-TW),
+pre:lang(zh-TW),
+kbd:lang(zh-TW),
+samp:lang(zh-TW),
+code:lang(zh-CN),
+pre:lang(zh-CN),
+kbd:lang(zh-CN),
+samp:lang(zh-CN),
 code:lang(zh),
 pre:lang(zh),
 kbd:lang(zh),
